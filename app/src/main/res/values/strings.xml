@@ -1,171 +1,287 @@
 <resources>
     <!-- Main -->
-    <string name="app_name">Wildlife Survival Test</string>
+    <string name="app_name">Zombie Test: Will You Die?</string>
     <string name="app_version">Version %s</string>
 
     <!-- Start -->
-    <string name="start_button">Start</string>
-    <string name="start_description">One of our scientists asked: "How much hard is it to survive in the wild without having any survival skills?" Other scientists became interested in this issue and created a test
-        to help find it out. Don\'t be shy, please sit down, today you will be among the test subjects!</string>
-    <string name="start_button_continue">Continue</string>
-    <string name="start_description_continue">This test subject won\'t last even a couple of hours in the wild, that\'s obvious!\n\nOh, are you here? Get back to the test, damn boy!</string>
+    <string name="start_button">Get Started</string>
+    <string name="start_description">The most accurate and mind-bending gay test ever created. Top scientists from around the globe grinded day and night just to answer the one question keeping you up at night: Are you actually into boys or what?</string>
+    <string name="start_button_continue">Keep Going</string>
+    <string name="start_description_continue">Oh, he\'s 100% gay, no test even needed.\nYo, you still there? Get your fruity ass back to the testing zone!</string>
+    <string name="start_button_difficulty">Difficulty</string>
+    <string name="start_button_difficulty_easy">Pussy</string>
+    <string name="start_button_difficulty_easy_gotcha">Trying to cheat again?</string>
+    <string name="start_button_difficulty_hard">GigaChad</string>
+    <string name="start_select_language_button">Select language</string>
+
+    <!-- Endings -->
+    <string name="endings_title">Results</string>
+    <string name="endings_stats_title">Statistics</string>
+    <string name="endings_diagnosis_title">Subject Diagnoses</string>
+    <string name="endings_diagnosis_description">Your diagnosis depends on where you failed or your final Straight-O-Meter Scale. Tap an icon for the full clinical report</string>
+    <string name="endings_counter_loses">Pathetic attempts to rig the system: %d</string>
+    <string name="endings_counter_wins">Cheated off some straight guy: %d</string>
+    <string name="endings_locked_title">Locked</string>
+    <string name="diagnosis_dialog_button_close">Understood</string>
+
+    <string name="ending_win_1">Gayest Straight Guy</string>
+    <string name="ending_win_33">Hide the Pride</string>
+    <string name="ending_win_66">Bet my ass your\'re gay</string>
+    <string name="ending_win_100">Real man</string>
+    <string name="ending_lose_4">Brokeback Mountain</string>
+    <string name="ending_lose_8">Once is a try, twice is a guy</string>
+    <string name="ending_lose_12">2–3 years in Dagestan and forget</string>
+    <string name="ending_lose_16">Real rear-wheeler</string>
+    <string name="ending_lose_20">Latent twink</string>
+    <string name="ending_lose_pussy">Gotcha, sneaky bastard</string>
+    <string name="ending_all">Gaylord</string>
+    <string name="ending_donate">Best gay ever</string>
 
     <!-- Game -->
-    <string name="game_button_next">Next</string>
-    <string name="game_button_finish">Finish</string>
-    <string name="game_questions_counter">%1$d/%2$d</string>
+    <string name="game_health_title">Straight-O-Meter</string>
+    <string name="game_questions">QUESTION</string>
+    <string name="game_questions_counter" translatable="false">%1$d/%2$d</string>
 
     <!-- Result -->
-    <string name="result_title">Test passed!</string>
-    <string name="result_text_result_definitely_not_survive">You don\'t really stand a chance of survival, test subject. Most likely, the first spider you meet will kill you, even if it is not poisonous. Scientists believe that you will simply die of fright when you see it.
-        To be more precise, you have about a %d%% chance of surviving in the wild, so it\'s better to stay at home and enjoy the city life!</string>
-    <string name="result_text_result_probably_not_survive">When scientists saw you for the first time, many of them said that you would not last even an hour in the wild, and they started to bet real money on it. But they were wrong, you can last a couple of hours
-        because you have about a %d%% chance for surviving in the wild. Now many scientists will have to eat only bread for a whole month, but still you should be careful in the wild, because you definitely won\'t last a couple of days there!</string>
-    <string name="result_text_result_close_to_survive">You know, the chances of you surviving in the wild are pretty good, about %d%%. But scientists believe that in your case it\'s like a coin toss: you may be lucky, or you may not.
-        Therefore, you\'re not bad, but if you stay alone in the wild, less snot, you have a hard way!</string>
-    <string name="result_text_result_survive">You\'ve scored about a %d%% chance for surviving in the wild, scientists didn\'t expect you to have that much potential. Many of them were arguing  and fighting, and most likely soon the test will be destroyed and completely rewritten.
-        But until this happens, you can celebrate your victory, because you are able to survive!</string>
-    <string name="result_text_result_definitely_survive">We decided to call Bear Grylls to tell him about it. After all, scientists believe that you are a real master of survival. They are sure that if they give you a stone in your hands and strip you naked, this will not prevent
-        you from living in the forest for your entire life. As a result, you scored a record %d%% chance to survive in the wild. Only a few are capable of this, congratulations!</string>
-    <string name="result_text_notice">Scientists can finally relax and return home to their families, because writing such a super scientific test is not an easy task!\n
-        If you liked the app, rate it or share the result with your friends, so that you can determine who of you can survive and who will be eaten by snails at the first day!\n</string>
-    <string name="result_text_full">Scientists can finally relax and return home to their families, because writing such a super scientific test is not an easy task!\n
-        If you liked the app, rate it or share the result with your friends, so that you can determine who of you can survive and who will be eaten by snails at the first day!\n
-        If you want more tests like this one, support the scientists and their families, this way you will help to speed up the scientific process (%s) :) Good luck!\n</string>
-    <string name="result_button_restart">Take test again</string>
+    <string name="result_title_win">Test passed! You are NOT gay!</string>
+    <string name="result_title_lose">Test completed! Verdict: You ARE gay!</string>
+    <string name="result_title_lose_pussy">Test failed! You are a PUSSY!</string>
+
+    <string name="result_text_result_win_1_32">Based on these numbers, let\'s just say you are the Gayest Straight Guy we\'ve ever encountered. Your results caused a massive brawl in the break room.
+        You\'re lucky the \"Straight\" team won the fight for your honor, because I already had a \"Gay\" certificate printed with your name on it. Shoo! Get out of here!</string>
+    <string name="result_text_result_win_33_65">We saw your skinny legs shaking during the test. You barely scraped through, but a result is a result: You are NOT gay. Rejoice, or weep.
+        Personally, I bet against you, and now my monthly salary is going straight into a stripper\'s thong. Screw this job, I quit!</string>
+    <string name="result_text_result_win_66_99">You held your ground. We had our doubts for a second, but you proved your \"compass\" always points in the right direction! One of the scientists bet his ass that you were one of the boys…
+        Well, at least now he doesn\'t even need to take the Gaytest himself! As for you — you\'re free to go.</string>
+    <string name="result_text_result_win_100">Some thought it was impossible, but you proved them wrong. You are the straightest specimen we have ever observed. One of our scientists bet his car that you were into boys…
+        Poor guy is being kicked out by his wife tonight, but at least we know for a fact: you are NOT gay!</string>
+    <string name="result_text_result_lose_4_7">When we analyzed the data, we were in total shock. The scientists have started covering their backs, because nobody knows what you\'re capable of! Honestly, I\'m a bit terrified myself.
+        Here\'s your certificate: you are a True Blue Gay. The gayest gay we\'ve ever encountered. Congratulations!</string>
+    <string name="result_text_result_lose_8_11">You tried to hide it, but your tendencies spoke for themselves. We aren\'t schoolboys here; we are credentialed scientists, so spotting a little twink like you is easy work.
+        Here\'s your certificate — show it to your boyfriend while we get back to work. And don\'t you dare stare at our staff on your way out!</string>
+    <string name="result_text_result_lose_12_15">In short: you\'re gay. Sure, you didn\'t show it right away, but we don\'t have multiple PhDs and work for breadcrumbs for nothing. One hint is all we need to identify your \"rear-wheel drive.\"
+        Boys, take him away. Where? 2-3 years in Dagestan and forget.</string>
+    <string name="result_text_result_lose_16_19">The scientists argued for a long time — some even threw punches — but the verdict is in. You are gay! Deep down you probably know it, even if you haven\'t accepted it yet.
+        Don\'t worry, you\'re not alone. Though there are no other \"rear-wheelers\" in this lab, so get out. We value our backsides; we have families!</string>
+    <string name="result_text_result_lose_20">To come so far only to fumble on the very last question… I was actually ready to sign your \"straight\" papers. Good thing we scientists weren\'t born yesterday; we know how to spot your kind.
+        Now beat it, you latent twink! Save your stories about liking girls for the circus. Everything is serious here!</string>
+    <string name="result_text_result_lose_pussy">Gotcha, you sneaky bastard! Thought you could outsmart the system and easy-mode your way out so we wouldn\'t find out who you really are? Too bad, you\'ve been caught red-handed, you little twink.
+        We\'ll see you at the retake, though let\'s be honest: it won\'t help. Everything is clear as day already. Boys, carry him out!</string>
+
+    <string name="result_text_result_gaylord">You\'ve mastered life—women fear you, men respect you. We\'ve forwarded your results to the relevant authorities; expect a call shortly with an invitation to join Gachimuchi. Congratulations!</string>
+
+    <string name="result_button_restart">Try again</string>
+    <string name="result_button_restart_description">Questions may vary</string>
     <string name="result_button_another_apps">Another tests</string>
     <string name="result_button_pay">Feed scientists</string>
-    <string name="result_test_share">I passed a Wildlife Survival Test with this result:\n%s\nAny guesses about YOUR result?:)\n\nhttps://play.google.com/store/apps/details?id=com.wildlifesurvivaltest</string>
 
-    <!-- Errors -->
-    <string name="dialog_connection_error_title">OOps</string>
-    <string name="dialog_connection_error_description">You need an Internet connection to use this app. Check your connection and try again</string>
-    <string name="dialog_connection_error_button">OK</string>
-    <string name="toast_choose_error">Please select an answer before further proceeding</string>
+    <string name="result_endings_new">New diagnosis documented</string>
+    <string name="result_endings_all_unlocked">You have collected all endings. Now you are a true Gaylord!</string>
+
+    <string name="result_test_share_win">My Straight-O-Meter survived with %1$d! I entered the lab and barely flinched. Which question will break you?\n\nGet it here: %2$s</string>
+    <string name="result_test_share_lose">I was exposed on question %1$d! My Straight-O-Meter dropped to zero… Which question will break you?\n\nGet it here: %2$s</string>
+    <string name="result_test_share_permanent_lose">EXPERIMENT ABORTED: I chose \"Pussy\" mode and got ejected from the lab. My Straight-O-Meter didn\'t even have time to start… Maybe you\'re braver than me?\n\nGet it here: %s</string>
+
+    <!-- Connection -->
+    <string name="connection_no_internet_title">SYSTEM BLACKOUT!</string>
+    <string name="connection_no_internet_description">Server link severed. We can\'t run this test offline; the lab needs to process your data on the fly. Turn the internet back on and let\'s get back to your evaluation.</string>
+
+    <!-- Access Dialog -->
+    <string name="access_dialog_title">Research Access Protocol</string>
+    <string name="access_dialog_warning">WARNING: This application is intended for entertainment purposes only. We do not seek to offend anyone\'s feelings or dignity. All tests and results are products of our lead lab assistants\' imaginations and hold no scientific or diagnostic value.</string>
+    <string name="access_dialog_ad_description">To maintain our laboratory equipment and ensure our scientists receive their salaries, this app contains minimal advertising. We require your consent for data processing to deliver relevant advertisements.</string>
+    <string name="access_dialog_privacy_policy">Review the Privacy Policy</string>
+    <string name="access_dialog_button_continue">Accept and proceed!</string>
+    <string name="access_dialog_button_finish">Exit Laboratory</string>
+
+    <!-- Feed -->
+    <string name="feed_button">Feed</string>
+    <string name="feed_description_before_pay">While you are completing this test, we are already designing a new \"obstacle course\" for your mind. But progress has stalled: the lead lab assistants have run out of cucumbers.\n
+        It just so happens that our scientists work strictly for \"green rations.\" And believe us, they find uses for them that aren\'t always found in cookbooks. Support our team with a \"cucumber\" — help science move forward and keep the scientists from getting lonely in the dark corridors.\n
+        All funds will go toward developing new content, and thanks to you, our researchers will be able to afford cucumbers of any size and form they require.</string>
+    <string name="feed_description_after_pay">Transaction complete. The cucumbers have been ordered, the lab assistants are vibrating with anticipation, and work on the new test has been accelerated by 200%. Don\'t ask what\'s happening in the dark corridors right now.</string>
 
     <!-- Questions -->
-    <string name="question_1">First, we should explain you the rules of the game, test subject. With a high probability, you may not find the answer that suits you, because scientists are smart and won\'t let you choose what you want.
-        Choose what is less likely to kill you in a dark and cold forest, so we will test your wits, okay?</string>
-    <string name="question_1_answer_1">Sounds pretty scary. Are you sure you are scientists?</string>
-    <string name="question_1_answer_2">Don\'t try to scare me, let\'s take your test!</string>
-    <string name="question_1_answer_3">Got it, let\'s go!</string>
+    <string name="question_1_a">Welcome to the Middle Ages. You\'re not the king, though. What\'s your job?</string>
+    <string name="question_1_a_answer_1">Rat Catcher (Professional Snitch Exterminator)</string>
+    <string name="question_1_a_answer_2">Whipping Boy (Professional Pain Taker)</string>
+    <string name="question_1_a_answer_3">Penguin flipper</string>
+    <string name="question_1_a_answer_4">Chimney Sweep</string>
+    <string name="question_1_a_answer_5">Gong Farmer (The Night Soil Specialist)</string>
 
-    <string name="question_2">You woke up in a cold sweat from a nightmare, looked around and realized that you were in some kind of a forest wilderness. How have you got here? No idea. The first thing you will do in such a situation:</string>
-    <string name="question_2_answer_1">I\'ll remember everything that I have learned in my life, and I\'ll understand that life hasn\'t prepare me for this. Looks like this is the end.</string>
-    <string name="question_2_answer_2">Most likely, I\'ll start crying loudly, maybe someone will hear and resque me!</string>
-    <string name="question_2_answer_3">It\'s a pity I don\’t have one more pair of pants, because it\'ll be problematic to wash these after realizing it\'s my last day</string>
-    <string name="question_2_answer_4">It\'s a pity that as a child I watched cartoons, and not the program "Ultimate Survival" with Bear Grylls, maybe I could have lasted a couple of days longer!</string>
+    <string name="question_1_b">Which of these veggies is your favorite? (Choose wisely…)</string>
+    <string name="question_1_b_answer_1">Cucumber</string>
+    <string name="question_1_b_answer_2">Eggplant (Yeah, that one)</string>
+    <string name="question_1_b_answer_3">Carrot (Long and crunchy)</string>
+    <string name="question_1_b_answer_4">Who cares about the taste? It\'s all about the shape and size!</string>
 
-    <string name="question_3">No matter how upsetting is the situation in which you found yourself, you have one useful little thing lying in your pocket, what is it?</string>
-    <string name="question_3_answer_1">Condoms</string>
-    <string name="question_3_answer_2">Mini Hadron Collider</string>
-    <string name="question_3_answer_3">Toilet roll</string>
-    <string name="question_3_answer_4">Garbage bag packaging</string>
+    <string name="question_2">Picture this: walking with a girl, and a group of guys blocks your path. The vibes are immaculate…ly bad. What\'s the move?</string>
+    <string name="question_2_answer_1">Mama\'s Little Track Star. Remember PE class and hit a world record speedrun out of there.</string>
+    <string name="question_2_answer_2">Mama\'s Little Crybaby. Start sobbing uncontrollably. If I pee myself, maybe they\'ll be too disgusted to touch me.</string>
+    <string name="question_2_answer_3">Mama\'s Little Saint. Start praying out loud. Maybe they won\'t hit a man of God and will just go for the girl instead.</string>
+    <string name="question_2_answer_4">Mama\'s Little Strategist. She\'s cooked anyway. I\'ll just pretend to be her pimp and try to make some profit. Stonks!</string>
 
-    <string name="question_4">You are standing somewhere in the forest. You have 4 cardinal directions to choose from, where will you go and why?</string>
-    <string name="question_4_answer_1">I\'ll go forward and rely on a blind luck.</string>
-    <string name="question_4_answer_2">I\'ll go back, because when I turned around, I saw moss! It is a pity that I forgot the school lessons and don\'t remember what it means.</string>
-    <string name="question_4_answer_3">I\'ll go to the left, like my father, who left for bread 15 years ago.</string>
-    <string name="question_4_answer_4">I\'ll go to the right and turn right every 100 steps, this should help!</string>
+    <string name="question_3_a">What\'s your body count? (We\'re talking about guys, obviously)</string>
+    <string name="question_3_a_answer_1">I didn\'t count</string>
+    <string name="question_3_a_answer_2">Just a lonely one</string>
+    <string name="question_3_a_answer_3">Does my hand count?</string>
+    <string name="question_3_a_answer_4">6–7?</string>
 
-    <string name="question_5">It\'s good that you are … by profession. Maybe it will help you survive!</string>
-    <string name="question_5_answer_1">Stripper</string>
-    <string name="question_5_answer_2">Beer taster</string>
-    <string name="question_5_answer_3">Director of an adult diaper company</string>
-    <string name="question_5_answer_4">Unemployed and homeless</string>
+    <string name="question_3_b">Btw, what\'s your take on heterosexuals?</string>
+    <string name="question_3_b_answer_1">Positive. They seem like nice people.</string>
+    <string name="question_3_b_answer_2">Negative. I don\'t really approve of their lifestyle.</string>
+    <string name="question_3_b_answer_3">Everyone has their own path. I couldn\'t care less.</string>
 
-    <string name="question_6">You also have one ability that can be useful for survival:</string>
-    <string name="question_6_answer_1">Hot hands. In the process of life, I have trained my hands so much that I can heat food with them faster than a microwave.</string>
-    <string name="question_6_answer_2">Iron stomach. I can eat everything from sand to tree bark and still be alive.</string>
-    <string name="question_6_answer_3">Immune to pain. As a child, I was beaten so often by my peers that I stopped feeling pain!</string>
+    <string name="question_4_a">Picture this: someone offers you 1000$ for a photoshoot in women\'s clothes. You taking it?</string>
+    <string name="question_4_a_answer_1">For a grand in cash? I\'d do way worse things than that.</string>
+    <string name="question_4_a_answer_2">I sometimes do that for free anyway, so easy money, I guess.</string>
+    <string name="question_4_a_answer_3">1000$? Where were you sooner? I once did it for a 2-liter bottle of cheap beer…</string>
 
-    <string name="question_7">Imagine a situation. You are walking through a dark forest and suddenly you notice that someone is moving towards you. Looking closer, you understand that it is a bear! And most importantly, he noticed you! Your actions?</string>
-    <string name="question_7_answer_1">Gotta run! No wonder I ran in the morning every day (at McDonald\'s).</string>
-    <string name="question_7_answer_2">There is nowhere to run! I need to take the biggest stick and remind what Mortal Kombat taught me.</string>
-    <string name="question_7_answer_3">I am Russian! A bear in the forest is an excellent means of transportation, like a business class taxi, otherwise I was already tired of walking. I\'m going to saddle him, he\'s just in time! Come here buddy!</string>
-    <string name="question_7_answer_4">I\'ll start screaming and crying, if I haven\'t cried out all the tears yet. Perhaps the bear will be frightened by the noise and run away.</string>
+    <string name="question_4_b">Your gym bro is struggling with a heavy bench press. How do you \"spot\" him?</string>
+    <string name="question_4_b_answer_1">I stand behind him and give him some tactile motivation from the chest.</string>
+    <string name="question_4_b_answer_2">I just scream \"LIGHTWEIGHT BABY\" until his ears bleed.</string>
+    <string name="question_4_b_answer_3">I record it for his OnlyFans account. Content is king.</string>
 
-    <string name="question_8">You are feeling severe hunger, so you need to try to get food in order to survive. This time you are lucky, scientists give you several food options to choose from, which one will you choose?</string>
-    <string name="question_8_answer_1">A couple of Australian cockroaches</string>
-    <string name="question_8_answer_2">Portion of mushrooms of unknown origin (looks edible)</string>
-    <string name="question_8_answer_3">Handful of belladonna</string>
-    <string name="question_8_answer_4">A couple of large green caterpillars</string>
+    <string name="question_5_a">Which of these would you pick as a hobby?</string>
+    <string name="question_5_a_answer_1">Rhythmic Gymnastics (Stay flexible, bro)</string>
+    <string name="question_5_a_answer_2">Figure Skating (Ice is my stage)</string>
+    <string name="question_5_a_answer_3">Ballet (Tight leggings? Yes please)</string>
+    <string name="question_5_a_answer_4">Belly Dancing (Shake what your mama gave ya)</string>
 
-    <string name="question_9">Let\'s move away from the topic of your possible imminent death in the forest and find out which of the qualities below are more suitable for you as a person.</string>
-    <string name="question_9_answer_1">I am cunning, able to think sensibly, analyze the situation, but I am not capable of any bold deeds.</string>
-    <string name="question_9_answer_2">I am strong, I have been involved in sports for the whole my life, but at the same time I have skipped school lessons and am not able to solve a simple first grade math problem.</string>
-    <string name="question_9_answer_3">I am very smart, but I am not able to pull up on the uneven bars once, and after the first push-up, I will most likely faint.</string>
-    <string name="question_9_answer_4">I am a jack-of-all-trades, able to build a house out of clay and create weapons out of sand, but at the same time I am also afraid of almost everything in the world.</string>
+    <string name="question_5_b">Let\'s play along for a second and pretend we believe you\'re straight. Pick a drink:</string>
+    <string name="question_5_b_answer_1">A glass of chilled Rosé</string>
+    <string name="question_5_b_answer_2">Non-alcoholic beer</string>
+    <string name="question_5_b_answer_3">Aperol Spritz</string>
+    <string name="question_5_b_answer_4">Lavender oat milk latte</string>
 
-    <string name="question_10">Imagine that for survival in the forest, scientists are ready to give you a weapon of your choice, it can help you defend yourself from predators and get food, which weapon will you choose?</string>
-    <string name="question_10_answer_1">Shiv</string>
-    <string name="question_10_answer_2">Pointed piece of glass</string>
-    <string name="question_10_answer_3">Wooden homemade spear</string>
+    <string name="question_6_a">Be honest: why do you think there are zero \"normal\" options in this test?</string>
+    <string name="question_6_a_answer_1">Because the \"scientists\" who made this have officially lost their minds.</string>
+    <string name="question_6_a_answer_2">Because normal answers are mid. Chaos is better.</string>
+    <string name="question_6_a_answer_3">Because the dev knows that if I downloaded this, I\'m already sus.</string>
+    <string name="question_6_a_answer_4">All of the above. It\'s a total circus.</string>
 
-    <string name="question_11">Imagine that the weapon did not help and you were bitten by a wild creature. Whose bite do you think will give you the best chance of survival?</string>
-    <string name="question_11_answer_1">Grey wolf</string>
-    <string name="question_11_answer_2">Reticulated python</string>
-    <string name="question_11_answer_3">Tarantula</string>
-    <string name="question_11_answer_4">Mad hermit man</string>
+    <string name="question_6_b">In which of these locations would you prefer to build your \"cozy nest\"?</string>
+    <string name="question_6_b_answer_1">Germany, Berlin</string>
+    <string name="question_6_b_answer_2">Thailand, Bangkok</string>
+    <string name="question_6_b_answer_3">USA, California</string>
+    <string name="question_6_b_answer_4">The Netherlands, Amsterdam</string>
 
-    <string name="question_12">Sooner or later you will be thirsty. You\'re in a forest, what do you think is a good indicator of water sources?</string>
-    <string name="question_12_answer_1">The sun will show me the way, I will look for the rare sun rays and move in their direction.</string>
-    <string name="question_12_answer_2">It seemed to me that from one side a bird was whistling: "One, two, Freddy\'s coming for you". I should go and see if a certain Freddy can save me!</string>
-    <string name="question_12_answer_3">I trust the wind. I will determine in which direction it blows and go with a fair wind!</string>
-    <string name="question_12_answer_4">If I don\'t go to the water, sooner or later the water will come to me. I\'d rather create some water collectors and wait for the rain.
-        My grandmother was a witch and taught me a couple of tricks to call rain, it\'s time to apply them!</string>
+    <string name="question_7_a">You pull up to meet two friends—a guy and a girl. The bro instantly goes in for a high-five, while the girl is already leaning in for a hug.
+        Who are you locking in with first and what\'s the move?</string>
+    <string name="question_7_a_answer_1">Bros before hoes. The homie gets the handshake first, no questions asked.</string>
+    <string name="question_7_a_answer_2">Forget the handshake, I\'m going in for the hug. My boy needs some love too!</string>
+    <string name="question_7_a_answer_3">The guy, obviously. You already know I\'m into boys.</string>
+    <string name="question_7_a_answer_4">Yo, scientists, give me some real options! I\'m straight as an arrow, dammit!</string>
 
-    <string name="question_13">In the wild, willy-nilly, you will have to start eating insects, especially if your stay in the forest will be long. What insects do you think you can eat?</string>
-    <string name="question_13_answer_1">I need to look for large insects - they are nutritious. There\'s always a chance they\'ll eat me first though!</string>
-    <string name="question_13_answer_2">As a child, I heard that there is a lot of protein in ants, so the first thing I will start looking for is anthills.</string>
-    <string name="question_13_answer_3">I will eat brightly colored insects that are also easier to find.</string>
-    <string name="question_13_answer_4">All of the above can be eaten, in any case it\'s better than my food in the student days.</string>
+    <string name="question_7_b">Club scenario: a girl approaches you and tries to hit on. Your response?</string>
+    <string name="question_7_b_answer_1">\"Sorry, I\'m already taken, and I would never cheat on him.\"</string>
+    <string name="question_7_b_answer_2">I\'d probably get so awkward I\'d embarrass myself… maybe even soil my pants.</string>
+    <string name="question_7_b_answer_3">I don\'t do clubs. I prefer vanilla house parties with my besties.</string>
+    <string name="question_7_b_answer_4">Yo, scientists, give me some real options! I\'m straight as an arrow, dammit!</string>
 
-    <string name="question_14">Let\'s complicate the task and suppose that you ended up in a wild forest in winter and, walking through the forest, came to the river, but it was covered with ice.
-        By the color of the ice you can determine how thick this ice is. What color should the ice be to be safe to walk on?</string>
-    <string name="question_14_answer_1">We\'re not in the store to buy colorful ice lolly, so the ice must be white!</string>
-    <string name="question_14_answer_2">Blue, because this is my favorite color.</string>
-    <string name="question_14_answer_3">I\'ve been playing Dota 2 for the whole my life and my weight is less than 50 kg, any ice will hold me, so the color is not important!</string>
-    <string name="question_14_answer_4">Yellow, because it is a sign that people have passed here before me.</string>
+    <string name="question_8">Remember the question about the thugs and your girlfriend? I\'m giving you one more shot, because your previous answer was a total fail.</string>
+    <string name="question_8_answer_1">Mama\'s Little Demolition Man. Go full kamikaze mode: scream at the top of your lungs and pretend you have a detonator in your pocket.</string>
+    <string name="question_8_answer_2">Mama\'s Little Good Boy. Tell them your mom doesn\'t let you talk to strangers. As they drag your girl into a van, remind her not to take any candy!</string>
+    <string name="question_8_answer_3">Mama\'s Little Menace. Punch the girl first. If you act completely unhinged, maybe they\'ll think you\'re a psycho and leave you alone.</string>
 
-    <string name="question_15">Agree, finding water in winter is not so difficult, because it is everywhere in the form of snow and ice. But which of the following is the best use for obtaining drinking water?</string>
-    <string name="question_15_answer_1">Fresh snow, because it\'s clean and I think it can be eaten instead of cereal for breakfast to quench your thirst.</string>
-    <string name="question_15_answer_2">Hard-packed snow because more water settles in it.</string>
-    <string name="question_15_answer_3">Yellow snow, because it contains more salt and the taste is felt more distinctly.</string>
-    <string name="question_15_answer_4">Any ice. More water can be obtained from it than from snow, while spending less energy.</string>
+    <string name="question_9_a">What do you think is the very first thing a gay guy thinks about in the morning?</string>
+    <string name="question_9_a_answer_1">How should I know?! I\'m not gay.</string>
+    <string name="question_9_a_answer_2">No clue, but I bet it involves a Lavender Oat Milk Latte.</string>
+    <string name="question_9_a_answer_3">I wouldn\'t know, but probably guys.</string>
+    <string name="question_9_a_answer_4">I think I see where this is going: the more I deny it, the more likely you\'ll call me \"closeted\" in the end, right?</string>
 
-    <string name="question_16">Let\'s test your survival instinct. If suddenly at night in the wild forest you were not alone, but together with your friend. It started to rain, thunder and lightning.
-        Your friend has a phone and is trying to get mobile signal. And suddenly lightning strikes him! In addition to the obvious shock, you understand that you need to take some action, what will you do?</string>
-    <string name="question_16_answer_1">I won\'t touch him, because I don\'t want to suffer with him. So I\'ll just wait until he wakes up. If not, I\'ll loot him pockets and move on.</string>
-    <string name="question_16_answer_2">I\'ll bury it shallow to ground it, and if it doesn\'t help, then rest in peace.</string>
-    <string name="question_16_answer_3">He was a close friend of mine, so I\'ll lean over and start pounding his chest, yelling: \"Wake up, don\'t die, you haven\'t given me two beers back yet!\"</string>
+    <string name="question_9_b">What would your dream girl look like?</string>
+    <string name="question_9_b_answer_1">I\'ve never really thought about it… As long as she\'s a living, breathing person, I\'m good.</string>
+    <string name="question_9_b_answer_2">I\'m not really into girls. Guys are more my speed.</string>
+    <string name="question_9_b_answer_3">Smart, beautiful, rich, and ready to do anything for me. And that\'s just the start—the list of red flags is ten pages long.</string>
 
-    <string name="question_17">Unfortunately, you failed to resurrect your friend and now you need to gather your thoughts and move on. However, this is not so easy, because you were close, and no one else will return two beers to you.
-        What thoughts should be kept in mind so as not to finally fall apart?</string>
-    <string name="question_17_answer_1">Thoughts that while a friend seems to be still warm, he will help warm up the food.</string>
-    <string name="question_17_answer_2">Thoughts that it will definitely not get worse, so you can be calmer.</string>
-    <string name="question_17_answer_3">Thoughts that a warm blanket, food and favorite cartoons about Winx fairies are waiting for you at home. We must continue to live at least for the sake of it!</string>
-    <string name="question_17_answer_4">Thoughts that you seem to have a mobile connection, you just need to climb a little higher and call for help!</string>
+    <string name="question_10">Scenario: You live with a gay roommate. He makes a \"move\" on you. What are you doing?</string>
+    <string name="question_10_answer_1">It\'s only gay if you make eye contact.</string>
+    <string name="question_10_answer_2">I\'d do it, but only if we keep it quick.</string>
+    <string name="question_10_answer_3">I\'d say yes. Anything for a true friend, right?</string>
+    <string name="question_10_answer_4">Fine, but I\'m the top. No debate.</string>
 
-    <string name="question_18">You seem to have come to terms with the loss of a friend. In order not to freeze to death and not repeat his fate, you need to choose a place where you will arrange an overnight stay. Which of the options would you prefer?</string>
-    <string name="question_18_answer_1">I will choose an open area. If I\ll build a fire, it\'s more likely to be noticed.</string>
-    <string name="question_18_answer_2">I will choose a closed flat area to get as much shelter from the wind as possible.</string>
-    <string name="question_18_answer_3">I will choose dense shrubs. It should be warmer and easier to make a fire there.</string>
+    <string name="question_11">Step aside, I\'ll take it from here. Now then… How would you best describe yourself?</string>
+    <string name="question_11_answer_1">I\'m a total gym rat and always in shape. I usually work out in a thong for better mobility.</string>
+    <string name="question_11_answer_2">I\'m a social butterfly and always the center of attention. I love gossiping about guys with my girls.</string>
+    <string name="question_11_answer_3">I\'m the \"therapist\" friend. I love hugging and comforting my homies, especially the cute ones.</string>
+    <string name="question_11_answer_4">I\'m not gay, look at yourselves, you nerds! (Incorrect answer, but feel free to try).</string>
 
-    <string name="question_19">To build a fire, the scientists will give you one thing to choose from this time, which one do you prefer? (Be aware, the situation with the friend is still going on)</string>
-    <string name="question_19_answer_1">Lighter</string>
-    <string name="question_19_answer_2">Hunting matches</string>
-    <string name="question_19_answer_3">Lighter fluid</string>
-    <string name="question_19_answer_4">Flint</string>
+    <string name="question_12_a">How do you feel about street fighting if your honor is on the line?</string>
+    <string name="question_12_a_answer_1">I prefer peaceful talks. I just got my nails done yesterday and they\'re literally perfect.</string>
+    <string name="question_12_a_answer_2">Fights terrify me. Getting beaten up is one thing, but I don\'t want to get \"humiliated\" afterward.</string>
+    <string name="question_12_a_answer_3">I\'m staying out of it. My grandma once beat me with a stick, and I\'ve been in \"pacifist mode\" ever since.</string>
+    <string name="question_12_a_answer_4">Fighting is for Neanderthals. I\'ll do whatever the guy wants, as long as he doesn\'t touch my face.</string>
 
-    <string name="question_20">Well, the last question. What advice would you give to any person who finds himself in the forest all alone and does not know how to survive?</string>
-    <string name="question_20_answer_1">Pray to God if you believe in him, and he will resque you!</string>
-    <string name="question_20_answer_2">If you woke up and found yourself in some strange dark place, there are 2 options: these are all the tricks of scientists and you are just a test subject, or you, unwittingly, turned out to be a participant in the Hunger Games (if you are not a Mockingjay, then good luck)</string>
-    <string name="question_20_answer_3">Get used to the forest life. Being a hermit is not so bad, a couple of thousand years ago people lived somehow, so you will survive too!</string>
+    <string name="question_12_b">Is true friendship possible between a man and a woman?</string>
+    <string name="question_12_b_answer_1">Sure, I have plenty of girlfriends. We even go shopping together.</string>
+    <string name="question_12_b_answer_2">Yes, I’ve been a permanent resident of the friendzone my whole life.</string>
+    <string name="question_12_b_answer_3">Yes, I always make it clear to them that we are just friends.</string>
+
+    <string name="question_13_a">Do you have any \"rainbow\" friends?</string>
+    <string name="question_13_a_answer_1">Yeah, I\'m cool with everyone.</string>
+    <string name="question_13_a_answer_2">Yeah, that\'s pretty much my entire squad.</string>
+    <string name="question_13_a_answer_3">Yeah, I call my homies \"gay\" so much that some of them probably are.</string>
+    <string name="question_13_a_answer_4">Yeah. Birds of a feather flock together, you know?</string>
+
+    <string name="question_13_b">If you weren\'t born human, which animal body would you feel most comfortable in?</string>
+    <string name="question_13_b_answer_1">A Raccoon (I just love touching things and digging through trash).</string>
+    <string name="question_13_b_answer_2">A Penguin (I like forming \"same-sex\" pairs and hatching rocks together).</string>
+    <string name="question_13_b_answer_3">A Giraffe (Up to 90% of our \"special time\" is between bros. Look it up!).</string>
+    <string name="question_13_b_answer_4">A Dolphin (I\'m just very affectionate and I don\'t care about gender).</string>
+
+    <string name="question_14">Scenario: You\'re stranded on a desert island. You can only pick one survival kit. Which one is it?</string>
+    <string name="question_14_answer_1">A tent, a medkit, and a giant sack of cucumbers (only for eating, obviously).</string>
+    <string name="question_14_answer_2">A lighter, a hunting knife, and bright red lipstick (to look fabulous for the rescue team).</string>
+    <string name="question_14_answer_3">Fresh water, warm clothes, and a nail polish set (in \"Hot Pink\").</string>
+    <string name="question_14_answer_4">A flare gun, a week\'s supply of food, and a floor-length pink evening dress.</string>
+
+    <string name="question_15">Scenario: You wake up and you\'re NOT gay. How do you even go on?</string>
+    <string name="question_15_answer_1">Don\'t even say that! I can\'t handle that kind of trauma!</string>
+    <string name="question_15_answer_2">I guess girls are fine too… As long as the vibes are good and there\'s mutual respect.</string>
+    <string name="question_15_answer_3">I\'m headed to the hardware store for some rope. A world without boys isn\'t a world I want to live in.</string>
+    <string name="question_15_answer_4">How about we imagine YOU guys aren\'t gay? Where would these questions come from then?! (Wrong answer, but go ahead and try).</string>
+
+    <string name="question_16_a">How emotional are you? Are you a \"cry me a river\" type of guy?</string>
+    <string name="question_16_a_answer_1">I cry every single day. Life is just too cruel to a sensitive soul like mine.</string>
+    <string name="question_16_a_answer_2">I\'m a total wreck. I start sobbing during the opening credits of \"Hachiko\".</string>
+    <string name="question_16_a_answer_3">I ran out of tears by age 15. Living with my \"preferences\" in this place is a struggle.</string>
+
+    <string name="question_16_b">You enter the gym: on the left, a fit girl is squatting; on the right, a massive bodybuilder is doing the same.
+        Where does your gaze go first?</string>
+    <string name="question_16_b_answer_1">The girl. I need to know where she got those stylish leggings.</string>
+    <string name="question_16_b_answer_2">The guy. Those glutes are a literal work of art.</string>
+    <string name="question_16_b_answer_3">The guy. That\'s my gym bro! Time for a tactical sneak-attack glute pinch.</string>
+    <string name="question_16_b_answer_4">The girl. She\'s my coach, I need to say hello before the workout.</string>
+
+    <string name="question_17">How often do you and your homies joke about being gay?</string>
+    <string name="question_17_answer_1">I have no friends. I joke to myself, but honestly, I\'m losing the punchline.</string>
+    <string name="question_17_answer_2">We joked until it became real. Now we\'re \"more than friends\". Oops.</string>
+    <string name="question_17_answer_3">All the time. We\'re basically missionaries spreading the \"good word\".</string>
+    <string name="question_17_answer_4">Constantly. Lately, we\'ve even started \"sword fighting\" to see who has the biggest blade.</string>
+
+    <string name="question_18">How do you feel about your body hair?</string>
+    <string name="question_18_answer_1">I shave everything! I can\'t stand being hairy.</string>
+    <string name="question_18_answer_2">I don\'t grow hair at all. Had a full-body laser removal ages ago.</string>
+    <string name="question_18_answer_3">I\'m naturally smooth, just like both of my dads.</string>
+    <string name="question_18_answer_4">I think shaving is a sin, so I basically look like Chewbacca\'s cousin.</string>
+
+    <string name="question_19">Scenario: You walk in on your bro watching gay porn and jerking off. What\'s your move?</string>
+    <string name="question_19_answer_1">I\'ll lend him a hand. Real friends don\'t let friends struggle alone.</string>
+    <string name="question_19_answer_2">I\'ll let him know I\'ve seen that video too. 10/10 recommendation.</string>
+    <string name="question_19_answer_3">How embarrassing! I told my boyfriend NOT to upload that video online!</string>
+    <string name="question_19_answer_4">Unbelievable… He always starts watching the good stuff without me!</string>
+
+    <string name="question_20">Final question: So, how did you like the test?</string>
+    <string name="question_20_answer_1">These \"scientists\" are clinically insane. I hated every second of it.</string>
+    <string name="question_20_answer_2">Thanks for the test! I learned things about myself that I should probably keep secret.</string>
+    <string name="question_20_answer_3">Forget the test… I don\'t even believe I\'m straight anymore.</string>
+
+    <!-- Errors -->
+    <string name="error">Error</string>
+    <string name="error_empty_questions">Error loading questions. Restarting the test…</string>
 
     <!-- Untranslatable -->
     <string name="app_ad_id" translatable="false">ca-app-pub-6102855810007577~3293871467</string>
-    <string name="banner_ad_unit_id" translatable="false">ca-app-pub-6102855810007577/5536891426</string>
-    <string name="video_ad_unit_id" translatable="false">ca-app-pub-6102855810007577/5598926013</string>
 
 </resources>

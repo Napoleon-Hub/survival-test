@@ -1,24 +1,26 @@
 package com.wildlifesurvivaltest.base
 
+import androidx.annotation.RawRes
 import androidx.lifecycle.ViewModel
-import androidx.lifecycle.viewModelScope
-import com.wildlifesurvivaltest.data.prefs.PrefsEntity
-import kotlinx.coroutines.channels.Channel
-import kotlinx.coroutines.flow.*
-import kotlinx.coroutines.launch
+import com.wildlifesurvivaltest.prefs.PrefsEntity
+import com.wildlifesurvivaltest.managers.music.AudioManager
+import com.wildlifesurvivaltest.models.Question
 
-
-abstract class BaseViewModel<Event : UiEvent, State : UiState, Effect : UiEffect>(
-    private val preferences: PrefsEntity
+abstract class BaseViewModel(
+    private val preferences: PrefsEntity,
+    private val audioManager: AudioManager
 ) : ViewModel() {
-
-    protected val isConnected: Boolean
-        get() = preferences.isConnected
 
     protected var gameBegun: Boolean
         get() = preferences.gameBegun
         set(value) {
             preferences.gameBegun = value
+        }
+
+    protected var isMuted: Boolean
+        get() = preferences.isMuted
+        set(value) {
+            preferences.isMuted = value
         }
 
     protected var lastQuestionIndex: Int
@@ -27,79 +29,32 @@ abstract class BaseViewModel<Event : UiEvent, State : UiState, Effect : UiEffect
             preferences.lastQuestionIndex = value
         }
 
-    var points: Int
-        get() = preferences.points
-        protected set(value) {
-            preferences.points = value
+    protected var health: Int
+        get() = preferences.health
+        set(value) {
+            preferences.health = value
         }
 
-    /**
-     * Create Initial State of View
-     */
-    private val initialState: State by lazy { createInitialState() }
-    abstract fun createInitialState(): State
-
-    /**
-     * Get Current State
-     */
-    private val currentState: State
-        get() = uiState.value
-
-    private val _uiState: MutableStateFlow<State> = MutableStateFlow(initialState)
-    val uiState = _uiState.asStateFlow()
-
-    private val _event: MutableSharedFlow<Event> = MutableSharedFlow()
-    private val event = _event.asSharedFlow()
-
-    /**
-     * We use channel for one-time events,
-     * because State and Shared flow safe state
-     */
-    private val _effect: Channel<Effect> = Channel()
-    val effect = _effect.receiveAsFlow()
-
-    /**
-     * Set new Event
-     */
-    fun setEvent(event: Event) {
-        val newEvent = event
-        viewModelScope.launch { _event.emit(newEvent) }
-    }
-
-    /**
-     * Set new Ui State
-     */
-    protected fun setState(reduce: State.() -> State) {
-        val newState = currentState.reduce()
-        _uiState.value = newState
-    }
-
-    /**
-     * Set new Effect
-     */
-    protected fun setEffect(builder: () -> Effect) {
-        val effectValue = builder()
-        viewModelScope.launch { _effect.send(effectValue) }
-    }
-
-    init {
-        subscribeEvents()
-    }
-
-    /**
-     * Start listening to Event
-     */
-    private fun subscribeEvents() {
-        viewModelScope.launch {
-            event.collect {
-                handleEvent(it)
-            }
+    protected var currentQuestionList: List<Question>
+        get() = preferences.currentQuestionList
+        set(value) {
+            preferences.currentQuestionList = value
         }
+
+    fun playMusic(@RawRes resId: Int) {
+        audioManager.playMusic(resId)
     }
 
-    /**
-     * Handle each event
-     */
-    abstract fun handleEvent(event: Event)
+    fun stopMusic() {
+        audioManager.stopMusic()
+    }
+
+    fun setMuteMusic(isMuted: Boolean) {
+        audioManager.setMute(isMuted)
+    }
+
+    open fun toggleMusic() {
+        isMuted = !isMuted
+    }
 
 }
